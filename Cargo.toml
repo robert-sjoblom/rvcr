@@ -24,7 +24,7 @@ compress = ["dep:zip"]
 [dependencies]
 anyhow = "1.0"
 async-trait = "0.1"
-base64 = "0.22"
+base64 = "0.23"
 bytes = "1.10"
 chrono = { version = "0.4", features = ["serde"] }
 http = "1.3"
@@ -36,7 +36,7 @@ task-local-extensions = "0.1"
 tracing = { version = "0.1", features = ["log"] }
 tracing-test = { version = "0.2", features = ["no-env-filter"] }
 vcr-cassette = "2"
-zip = { version = "4", optional = true }
+zip = { version = "9", optional = true }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["full"] }
