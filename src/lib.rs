@@ -463,7 +463,7 @@ impl Drop for VCRMiddleware {
 
                 let mut zip = zip::ZipWriter::new(file);
 
-                let options = zip::write::FileOptions::default()
+                let options = zip::write::SimpleFileOptions::default()
                     .compression_method(zip::CompressionMethod::Bzip2)
                     .compression_level(Some(9))
                     .unix_permissions(0o644);
